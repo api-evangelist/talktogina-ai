@@ -66,7 +66,7 @@
 
 Talk To Gina provides an AI Chief of Staff for growing businesses, handling busywork such as drafting replies, proposals, follow‑ups, managing CRM entries, and running scheduled routines. It ensures nothing is sent without user approval and supports agencies, consultants, service businesses, and teams needing automated assistance.
 
-**Areas:** AI · Automation · Business · Productivity · SaaS
+**Areas:** Artificial Intelligence · Automation · Business · Productivity · Software-as-a-Service
 
 ## Talk To Gina on APIs.io
 
@@ -82,12 +82,13 @@ Event-driven and webhook contracts.
 
 - [Talktogina Ai Webhooks](https://apis.io/asyncapis/talktogina-ai/talktogina-ai-webhooks/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Talk To Gina Authentication](https://apis.io/security/talktogina-ai/talktogina-ai-authentication/)
 - [Talk To Gina Domain Security](https://apis.io/security/talktogina-ai/talktogina-ai-domain-security/)
+- [Talk To Gina Trust Center](https://apis.io/security/talktogina-ai/talktogina-ai-trust-center/)
 
 ## Where to find this API
 
@@ -96,14 +97,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://talktogina.ai/)
 - [Documentation](https://talktogina.ai/get-started/)
 - [Getting started](https://talktogina.ai/get-started/)
+- [Pricing](https://talktogina.ai/pricing/)
 - [Support](https://app.talktogina.ai/support)
 - [Changelog](https://talktogina.ai/releases/)
+- [Security](https://app.talktogina.ai/security)
+- [Compliance](https://talktogina.ai/trust)
 - [Terms of service](https://app.talktogina.ai/terms)
 - [Privacy policy](https://app.talktogina.ai/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 31.0** — thin · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 31.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -114,14 +118,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 38.1 |
 | Access clarity | 27.7 |
 
-**Agent readiness 40.6** — agent-ready (gated down from agent-native)
+**Agent readiness 38.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -143,6 +147,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
